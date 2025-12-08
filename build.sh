@@ -2,7 +2,7 @@
 set -ex
 mkdir /output -p
 if ! which ympstrap >/dev/null ; then
-    wget https://gitlab.com/turkman/devel/sources/ymp/-/raw/master/scripts/ympstrap -O /bin/ympstrap
+    wget https://gitlab.com/turkmen-linux/devel/sources/ymp/-/raw/master/scripts/ympstrap -O /bin/ympstrap
     chmod +x /bin/ympstrap
 fi
 # create rootfs
@@ -20,4 +20,4 @@ echo "##### $(date) #####" > /output/turkman-rootfs-minimal.revdeb-rebuild
 chroot rootfs ymp rbd --allow-oem >> /output/turkman-rootfs-minimal.revdeb-rebuild
 umount -lf rootfs/proc
 
-tar --gzip -cf /output/turkman-rootfs-minimal.tar.gz rootfs/*
+tar --gzip -cf /output/turkmen-rootfs-minimal.tar.gz rootfs/*
