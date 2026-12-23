@@ -2,7 +2,7 @@
 set -ex
 mkdir /output -p
 if ! which ympstrap >/dev/null ; then
-    wget https://gitlab.com/turkmen-linux/devel/sources/ymp/-/raw/master/scripts/ympstrap -O /bin/ympstrap
+    wget https://codeberg.org/turkmen-linux/ymp2/raw/branch/master/data/scripts/ympstrap -O /bin/ympstrap
     chmod +x /bin/ympstrap
 fi
 # create rootfs
