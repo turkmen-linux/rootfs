@@ -21,3 +21,4 @@ chroot rootfs ymp rbd --allow-oem >> /output/turkman-rootfs-minimal.revdeb-rebui
 umount -lf rootfs/proc
 
 tar --gzip -cf /output/turkmen-rootfs-minimal.tar.gz rootfs/*
+
